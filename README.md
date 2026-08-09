@@ -59,6 +59,7 @@ The system provides a simple, low-cost solution for rain detection and can be ex
 | Negative (−) | GND |
 
 ---
+##CIRKIT SIMULATION[https://app.cirkitdesigner.com/project/e0438665-cda3-4667-b025-a4bcbf1edec2]
 
 ## ⚙️ Working Principle
 
